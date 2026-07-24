@@ -375,12 +375,11 @@ in
         alias obs="obsidian --enable-features=UseOzonePlatform --ozone-platform=wayland"
       '';
 
-      # promptInit is guaranteed to run late in the NixOS bash setup process
-      promptInit = ''
+      # Force Zoxide to initialize at the absolute end of the file (AFTER Starship)
+      promptInit = lib.mkAfter ''
         eval "$(${pkgs.zoxide}/bin/zoxide init bash)"
       '';
     };
-
     # Run the SSH agent and automatically store passphrases on first use
     programs.ssh = {
       startAgent = true;

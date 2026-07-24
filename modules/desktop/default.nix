@@ -53,6 +53,7 @@
     (chromium.override { enableWideVine = true; })
 
     btop
+    haruna
   ];
 
   fonts.packages = with pkgs; [

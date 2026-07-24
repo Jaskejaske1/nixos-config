@@ -369,13 +369,15 @@ in
     };
 
     programs.bash = {
+      # Custom AZERTY aliases and base setup
       interactiveShellInit = ''
-        # Initialize zoxide shell hook
-        eval "$(${pkgs.zoxide}/bin/zoxide init bash)"
-
-        # Set up custom AZERTY aliases
         alias ewa="eza -lah --git"
         alias obs="obsidian --enable-features=UseOzonePlatform --ozone-platform=wayland"
+      '';
+
+      # promptInit is guaranteed to run late in the NixOS bash setup process
+      promptInit = ''
+        eval "$(${pkgs.zoxide}/bin/zoxide init bash)"
       '';
     };
 

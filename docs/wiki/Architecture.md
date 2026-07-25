@@ -4,22 +4,25 @@ This page describes the active structure of the `tacos` flake.
 
 ## Flake Topology
 
-`flake.nix` defines one NixOS configuration:
+`flake.nix` defines the multi-host system configurations:
 
-- `nixosConfigurations.tacos`
+- `nixosConfigurations.tacos` (HP EliteBook 830 G6)
+- `nixosConfigurations.desktop` (Template)
 
 Current inputs:
 
 - `nixpkgs` pinned to `nixos-26.05`
 - `codex-cli-nix` following the same `nixpkgs`
+- `nixos-hardware` providing community-verified hardware blueprints
 
 ## Host Boundary
 
-`hosts/tacos/` contains host-specific state:
+`hosts/<name>/` contains host-specific state:
 
-- hardware configuration
-- host name
-- state version
+- `hardware-configuration.nix` (generated disk/filesystem state)
+- `nixos-hardware` profile injection
+- proprietary package blacklists (e.g., `intel-ocl`)
+- host name and state version
 - primary user declaration
 - configuration revision policy
 

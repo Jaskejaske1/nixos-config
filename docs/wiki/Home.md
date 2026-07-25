@@ -23,9 +23,9 @@ It is stored in-tree under `docs/wiki/` as source material. It does not publish 
 
 ## Read This First
 
-- [Tacos Commands](./Tacos-Commands.md)
-- [Operations Runbook](./Operations-Runbook.md)
-- [Architecture](./Architecture.md)
+- [Tacos Commands](Tacos-Commands)
+- [Operations Runbook](Operations-Runbook)
+- [Architecture](Architecture)
 
 ## Core Rules
 

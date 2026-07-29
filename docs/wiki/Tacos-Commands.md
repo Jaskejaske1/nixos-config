@@ -18,8 +18,6 @@ Use these categories exactly when documenting or automating behavior:
 - `store-writing`: may fetch or realise Nix store paths without activating the system
 - `system-activating`: changes the live system state
 - `remote-writing`: mutates a remote repository (like GitHub wiki)
-- `store-writing`: may fetch or realise Nix store paths without activating the system
-- `system-activating`: changes the live system state
 - `destructive-maintenance`: removes historical state and reclaims disk space
 
 ## Command Matrix

@@ -24,7 +24,7 @@ flake.nix                 # Flake inputs and host outputs
 hosts/tacos/              # Host-specific identity and hardware state
 modules/core/             # Shared base system behavior and tacos helpers
 modules/desktop/          # Graphical session and desktop-facing packages
-modules/profiles/         # Capability profiles (web, C++, travel, hardware, networking)
+modules/profiles/         # Capability profiles (web, direnv, travel, hardware, networking)
 docs/wiki/                # In-repo wiki source pages that can be mirrored to GitHub Wiki
 AGENTS.md                 # Mandatory rules for coding agents
 SKILLS.md                 # Supplemental execution conventions
@@ -35,7 +35,7 @@ SKILLS.md                 # Supplemental execution conventions
 - `modules/core/`: boot defaults, locale, Nix settings, Syncthing, Snapper, helper scripts.
 - `modules/desktop/`: KDE Plasma 6, PipeWire, Firefox, Zed, Codex CLI, and desktop packages.
 - `modules/profiles/dev-web.nix`: Node 24, fnm, PHP 8.3, Composer, PowerShell, Obsidian, terminal tools.
-- `modules/profiles/dev-cpp.nix`: GCC 13, CMake, Ninja, SDL3, OpenGL, Wayland, X11, XCB, PipeWire-related dev packages.
+- `modules/profiles/dev-direnv.nix`: Direnv and nix-direnv enablement for project-scoped shell environments such as the `lit` project.
 - `modules/profiles/net-lab.nix`: Wireshark enablement and group access.
 - `modules/profiles/hardware.nix`: serial tooling and `dialout` access.
 - `modules/profiles/road-trip.nix`: TLP battery tuning, Intel video decode, and `mpv` defaults.

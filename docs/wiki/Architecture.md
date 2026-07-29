@@ -6,7 +6,7 @@ This page describes the active structure of the `tacos` flake.
 
 `flake.nix` defines the multi-host system configurations:
 
-- `nixosConfigurations.tacos` (HP EliteBook 830 G6)
+- `nixosConfigurations.tacos` (HP EliteBook 850 G6, using the closest available `hp-elitebook-830g6` nixos-hardware profile)
 - `nixosConfigurations.desktop` (Template)
 
 Current inputs:
@@ -58,7 +58,6 @@ Graphical workstation layer:
 Capability modules:
 
 - `dev-web.nix`: Node 24, fnm, PHP 8.3, Composer, PowerShell, Obsidian, terminal tools
-- `dev-cpp.nix`: GCC 13, CMake, Ninja, SDL3, Wayland, X11, XCB, GL, PipeWire dev packages
 - `dev-direnv.nix`: Direnv and nix-direnv enablement for project-scoped shell environments
 - `net-lab.nix`: Wireshark enablement and group access
 - `hardware.nix`: `picocom` and `dialout` access
@@ -71,6 +70,6 @@ The system is optimized for:
 
 - a Git-first NixOS workflow
 - Zed-centric development
-- modern web and C++ project support
+- modern web development and project-scoped direnv environments
 - conservative live-system mutation rules
 - AI-assisted implementation under explicit policy control

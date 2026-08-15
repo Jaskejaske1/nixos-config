@@ -54,7 +54,6 @@
 
     btop
     haruna
-    rclone
   ];
 
   fonts.packages = with pkgs; [

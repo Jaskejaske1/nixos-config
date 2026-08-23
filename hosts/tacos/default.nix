@@ -8,6 +8,7 @@
 {
   imports = [
     ./hardware-configuration.nix
+    ./disko.nix
     ../../modules/core
     ../../modules/desktop
     ../../modules/profiles/dev-web.nix
